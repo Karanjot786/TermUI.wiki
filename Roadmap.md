@@ -19,10 +19,13 @@ TermUI ships a working core today:
 |---|---|---|
 | Wave 1 | Core widgets | Merging now |
 | Waves 2 to 4 | Capabilities, adapters, prompts, registry, templates | All assigned |
-| Wave 5 | Coverage and polish | Opening next |
-| Waves 6 to 10 | Widgets, hooks, subsystems, DX, differentiators | Planned |
+| Wave 5 | Coverage and polish | Open and claimable |
+| Wave 6 | New widgets | Open and claimable |
+| Wave 7 | Hooks and core depth | Open and claimable |
+| Wave 8 | Subsystem depth | Open and claimable |
+| Waves 9 to 10 | DX and differentiators | Planned |
 
-Every issue in waves 1 to 4 is assigned. If you arrived now, look at Wave 5 and the planned waves below. Comment on an issue when it opens, or open a new issue for anything you find missing.
+Waves 5 to 8 are open right now with 55 unassigned issues across all skill levels. Browse [open good first issues](https://github.com/Karanjot786/TermUI/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+no%3Aassignee) or the [project board](https://github.com/users/Karanjot786/projects/2). Comment "I would like to work on this" to claim one. You hold at most 2 open issues at a time.
 
 ## Wave 5: Coverage and polish
 
